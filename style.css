@@ -1,0 +1,71 @@
+:root {
+  /**Debemos usar snake_case de una manera particular**/
+  /*--mi-variable: #ff0000;*/
+  /*--medida: 22px;*/
+  --default: 5px;
+  --primary-color: rebeccapurple;
+  /*--child: 1;*/
+}
+div {
+  padding: var(--default);
+  border: 1px solid var(--primary-color);
+}
+span {
+  border: 1px solid red;
+  padding: 2px;
+}
+
+.inicio ~ div {
+  color: green;
+}
+
+/**Operadores son:(espacio) hijo lejano --- (>)hijo directo ----  (+) hermano  ----  (~)hermano lejano **/
+/**Como hago para llegar al padre**/
+/*.titulo {
+  color: var(--mi-variable);
+  font-size: var(--medida);
+}
+
+.seccion {
+  color: var(--mi-variable);
+  --otro-color: #07bb1f;
+}
+
+.seccion_texto {
+  color: var(--otro-color);
+}
+
+.seccion_pregunta {
+  font-size: var(--medida);
+}*/
+
+/*.ball {
+  width: var(--default);
+  height: var(--default);
+
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+}
+.balls {
+  display: flex;
+  gap: 5px;
+}
+.ball:nth-child(2) {
+  --child: 2;
+  width: calc(var(--default) + (var(--default) * var(--child) / 10));
+  height: calc(var(--default) + (var(--default) * var(--child) / 10));
+}
+
+.ball:nth-child(3) {
+  --child: 3;
+
+  width: calc(var(--default) + (var(--default) * var(--child) / 10));
+  height: calc(var(--default) + (var(--default) * var(--child) / 10));
+}
+
+.ball:nth-child(4) {
+  --child: 4;
+  width: calc(var(--default) + (var(--default) * var(--child) / 10));
+  height: calc(var(--default) + (var(--default) * var(--child) / 10));
+}*/
